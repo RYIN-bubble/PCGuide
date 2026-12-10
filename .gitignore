@@ -1,0 +1,11 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temp / Logs / Archives
+*.tmp
+.tmp_*.txt
+*.log
+*.zip
+node_modules/

@@ -1,0 +1,33 @@
+{
+  "name": "PCGuide — Windows操作と発見の鍵盤書庫",
+  "short_name": "PCGuide",
+  "description": "必要なPC操作をすぐ調べられ、知らない便利な機能を次々と発見・練習できるPC/iPhone対応ガイド",
+  "lang": "ja",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#EAE6DC",
+  "theme_color": "#E8501E",
+  "categories": ["education", "productivity", "reference"],
+  "icons": [
+    {
+      "src": "./assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./assets/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

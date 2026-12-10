@@ -1,0 +1,119 @@
+{
+  "categories": [
+    {
+      "id": "keyboard",
+      "label": "キー・文字編集"
+    },
+    {
+      "id": "mouse",
+      "label": "マウス・タッチパッド"
+    },
+    {
+      "id": "windows",
+      "label": "Windowsの画面操作"
+    },
+    {
+      "id": "files",
+      "label": "ファイル・フォルダー"
+    },
+    {
+      "id": "system",
+      "label": "システム・標準機能"
+    },
+    {
+      "id": "access",
+      "label": "アクセシビリティ"
+    },
+    {
+      "id": "browser",
+      "label": "Webブラウザ"
+    },
+    {
+      "id": "ime",
+      "label": "日本語入力"
+    },
+    {
+      "id": "office",
+      "label": "Office共通・OneNote"
+    },
+    {
+      "id": "word",
+      "label": "Word"
+    },
+    {
+      "id": "excel",
+      "label": "Excel"
+    },
+    {
+      "id": "powerpoint",
+      "label": "PowerPoint"
+    },
+    {
+      "id": "outlook",
+      "label": "Outlook"
+    },
+    {
+      "id": "development",
+      "label": "開発ツール"
+    },
+    {
+      "id": "utilities",
+      "label": "PowerToys"
+    },
+    {
+      "id": "creation",
+      "label": "制作ツール"
+    }
+  ],
+  "platforms": {
+    "win11": "Windows 11",
+    "win10": "Windows 10"
+  },
+  "modes": {
+    "desktop": "WindowsデスクトップアプリまたはOS操作",
+    "web": "Windows上で利用するWeb版",
+    "terminal": "Windowsから利用するコマンドライン"
+  },
+  "levels": {
+    "1": "基本",
+    "2": "応用",
+    "3": "上級"
+  },
+  "products": [
+    "blender",
+    "chrome",
+    "chrome-devtools",
+    "edge",
+    "excel",
+    "explorer",
+    "firefox",
+    "game-bar",
+    "general",
+    "git",
+    "microsoft-365",
+    "microsoft-ime",
+    "obs",
+    "onedrive",
+    "onenote",
+    "outlook-classic",
+    "outlook-new",
+    "powerpoint",
+    "powershell",
+    "powertoys",
+    "snipping-tool",
+    "unity",
+    "vscode",
+    "windows-accessibility",
+    "windows-backup",
+    "windows-clipboard",
+    "windows-input",
+    "windows-security",
+    "windows-settings",
+    "windows-shell",
+    "windows-terminal",
+    "winget",
+    "word",
+    "wsl"
+  ],
+  "legacy_source_id": "lifecycle"
+}

@@ -1,0 +1,1222 @@
+[
+  {
+    "id": "win-keys",
+    "title": "Windows keyboard shortcuts",
+    "url": "https://support.microsoft.com/en-us/accessibility/windows/keyboard-shortcuts-in-windows",
+    "publisher": "Microsoft Support",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "win-input",
+    "title": "Accessibility settings for input devices",
+    "url": "https://support.microsoft.com/en-us/accessibility/windows/make-your-mouse-keyboard-and-other-input-devices-easier-to-use",
+    "publisher": "Microsoft Support",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "win-fn",
+    "title": "ファンクションキーの動作",
+    "url": "https://support.microsoft.com/ja-jp/windows/hardware/input-devices/some-function-keys-aren-t-working-the-way-they-did-before",
+    "publisher": "Microsoft Support",
+    "type": "official",
+    "language": "ja",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "mouse",
+    "title": "Change mouse settings",
+    "url": "https://support.microsoft.com/en-us/windows/hardware/input-devices/change-mouse-settings",
+    "publisher": "Microsoft Support",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "gestures",
+    "title": "Touch gestures for Windows",
+    "url": "https://support.microsoft.com/en-us/windows/hardware/input-devices/touch-gestures-for-windows",
+    "publisher": "Microsoft Support",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "win-settings",
+    "title": "Explore Windows Settings",
+    "url": "https://support.microsoft.com/en-us/windows/experience/exploring-windows-settings",
+    "publisher": "Microsoft Support",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "snap",
+    "title": "Snap Your Windows",
+    "url": "https://support.microsoft.com/en-us/windows/experience/snap-your-windows",
+    "publisher": "Microsoft Support",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "explorer",
+    "title": "File Explorer in Windows",
+    "url": "https://support.microsoft.com/en-us/windows/experience/fileexplorer/file-explorer-in-windows",
+    "publisher": "Microsoft Support",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "zip",
+    "title": "ZIP and unzip files",
+    "url": "https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/zip-and-unzip-files",
+    "publisher": "Microsoft Support",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "onedrive",
+    "title": "OneDrive Files On-Demand",
+    "url": "https://support.microsoft.com/en-us/onedrive/save-disk-space-with-onedrive-files-on-demand-for-windows",
+    "publisher": "Microsoft Support",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "onedrive-version",
+    "title": "Restore a previous version in OneDrive",
+    "url": "https://support.microsoft.com/en-us/onedrive/restore-a-previous-version-of-a-file-stored-in-onedrive",
+    "publisher": "Microsoft Support",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "defaultapps",
+    "title": "Change default apps",
+    "url": "https://support.microsoft.com/en-us/windows/apps/change-default-apps-in-windows",
+    "publisher": "Microsoft Support",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "startup",
+    "title": "Configure startup applications",
+    "url": "https://support.microsoft.com/en-us/windows/experience/startup-boot/configure-startup-applications-in-windows",
+    "publisher": "Microsoft Support",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "storage",
+    "title": "Manage drive space with Storage Sense",
+    "url": "https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/manage-drive-space-with-storage-sense",
+    "publisher": "Microsoft Support",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "display",
+    "title": "Change screen resolution and layout",
+    "url": "https://support.microsoft.com/en-us/windows/hardware/display-graphics/change-your-screen-resolution-and-layout-in-windows",
+    "publisher": "Microsoft Support",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "multimon",
+    "title": "Use multiple monitors",
+    "url": "https://support.microsoft.com/en-us/windows/hardware/display-graphics/how-to-use-multiple-monitors-in-windows",
+    "publisher": "Microsoft Support",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "bluetooth",
+    "title": "Pair a Bluetooth device",
+    "url": "https://support.microsoft.com/en-us/windows/hardware/bluetooth/pair-a-bluetooth-device-in-windows",
+    "publisher": "Microsoft Support",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "sys-tools",
+    "title": "System configuration tools in Windows",
+    "url": "https://support.microsoft.com/en-us/windows/experience/system-configuration-tools-in-windows",
+    "publisher": "Microsoft Support",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "audio",
+    "title": "Fix sound or audio problems",
+    "url": "https://support.microsoft.com/en-us/windows/hardware/audio/fix-sound-or-audio-problems-in-windows",
+    "publisher": "Microsoft Support",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "audio-volume",
+    "title": "Fix low or quiet sound in Windows",
+    "url": "https://support.microsoft.com/en-us/windows/hardware/audio/fix-low-or-quiet-sound-in-windows",
+    "publisher": "Microsoft Support",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "filehistory",
+    "title": "Backup and restore with File History",
+    "url": "https://support.microsoft.com/en-au/windows/experience/backup-recovery/backup-and-restore-with-file-history",
+    "publisher": "Microsoft Support",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "backup",
+    "title": "Backup, restore and recovery in Windows",
+    "url": "https://support.microsoft.com/en-us/windows/experience/backup-recovery/backup-restore-and-recovery-in-windows",
+    "publisher": "Microsoft Support",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "snip",
+    "title": "Use Snipping Tool to capture screenshots",
+    "url": "https://support.microsoft.com/en-us/windows/apps/use-snipping-tool-to-capture-screenshots",
+    "publisher": "Microsoft Support",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "prtsc",
+    "title": "Keyboard shortcut for Print Screen",
+    "url": "https://support.microsoft.com/en-us/windows/experience/keyboard-shortcut-for-print-screen",
+    "publisher": "Microsoft Support",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "clipboard",
+    "title": "Using the clipboard",
+    "url": "https://support.microsoft.com/en-us/windows/apps/using-the-clipboard",
+    "publisher": "Microsoft Support",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "a11y",
+    "title": "Windows keyboard shortcuts for accessibility",
+    "url": "https://support.microsoft.com/en-us/accessibility/windows/windows-keyboard-shortcuts-for-accessibility",
+    "publisher": "Microsoft Support",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "see",
+    "title": "Make Windows easier to see",
+    "url": "https://support.microsoft.com/en-us/accessibility/windows/make-windows-easier-to-see",
+    "publisher": "Microsoft Support",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "captions",
+    "title": "Use live captions",
+    "url": "https://support.microsoft.com/en-us/accessibility/windows/use-live-captions-to-better-understand-audio",
+    "publisher": "Microsoft Support",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "lifecycle",
+    "title": "Windows 10 support ended on October 14, 2025",
+    "url": "https://support.microsoft.com/en-gb/windows/deployment/updates-lifecycle/windows-10-support-has-ended-on-october-14-2025",
+    "publisher": "Microsoft Support",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "chrome-keys",
+    "title": "Chrome keyboard shortcuts",
+    "url": "https://support.google.com/chrome/answer/157179",
+    "publisher": "Google",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "chrome-private",
+    "title": "Browse in Incognito mode",
+    "url": "https://support.google.com/chrome/answer/95464",
+    "publisher": "Google",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "chrome-profile",
+    "title": "Manage Chrome with multiple profiles",
+    "url": "https://support.google.com/chrome/answer/2364824",
+    "publisher": "Google",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "chrome-site",
+    "title": "Change site settings permissions",
+    "url": "https://support.google.com/chrome/answer/114662",
+    "publisher": "Google",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "chrome-tabs",
+    "title": "Use tabs in Chrome",
+    "url": "https://support.google.com/chrome/answer/2391819",
+    "publisher": "Google",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "edge-keys",
+    "title": "Keyboard shortcuts in Microsoft Edge",
+    "url": "https://support.microsoft.com/en-gb/edge/keyboard-shortcuts-in-microsoft-edge",
+    "publisher": "Microsoft Support",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "edge-tracking",
+    "title": "Tracking prevention in Microsoft Edge",
+    "url": "https://support.microsoft.com/en-us/edge/learn-about-tracking-prevention-in-microsoft-edge",
+    "publisher": "Microsoft Support",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "firefox-keys",
+    "title": "Firefox keyboard shortcuts",
+    "url": "https://support.mozilla.org/en-US/kb/keyboard-shortcuts-perform-firefox-tasks-quickly",
+    "publisher": "Mozilla",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "firefox-private",
+    "title": "Private Browsing in Firefox",
+    "url": "https://support.mozilla.org/en-US/kb/private-browsing-use-firefox-without-history",
+    "publisher": "Mozilla",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "firefox-reader",
+    "title": "Firefox Reader View",
+    "url": "https://support.mozilla.org/en-US/kb/firefox-reader-view-clutter-free-web-pages",
+    "publisher": "Mozilla",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "devtools",
+    "title": "Chrome DevTools keyboard shortcuts",
+    "url": "https://developer.chrome.com/docs/devtools/shortcuts/",
+    "publisher": "Google Chrome for Developers",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "devtools-net",
+    "title": "Inspect network activity",
+    "url": "https://developer.chrome.com/docs/devtools/network/",
+    "publisher": "Google Chrome for Developers",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "ime",
+    "title": "Microsoft 日本語 IME",
+    "url": "https://support.microsoft.com/ja-jp/windows/hardware/input-devices/microsoft-japanese-ime",
+    "publisher": "Microsoft Support",
+    "type": "official",
+    "language": "ja",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "keyboard-tips",
+    "title": "Windows keyboard tips and tricks",
+    "url": "https://support.microsoft.com/en-us/windows/hardware/input-devices/windows-keyboard-tips-and-tricks",
+    "publisher": "Microsoft Support",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "voice",
+    "title": "Use voice typing on your PC",
+    "url": "https://support.microsoft.com/en-us/accessibility/windows/use-voice-typing-to-talk-instead-of-type-on-your-pc",
+    "publisher": "Microsoft Support",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "voice-privacy",
+    "title": "Windows speech, voice activation, inking, typing and privacy",
+    "url": "https://support.microsoft.com/en-gb/windows/privacy/speech-voice-activation-inking-typing-and-privacy",
+    "publisher": "Microsoft Support",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "autosave",
+    "title": "What is AutoSave?",
+    "url": "https://support.microsoft.com/en-us/office/collab-files/what-is-autosave",
+    "publisher": "Microsoft Support",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "word-keys",
+    "title": "Keyboard shortcuts in Word",
+    "url": "https://support.microsoft.com/en-us/accessibility/word/keyboard-shortcuts-in-word",
+    "publisher": "Microsoft Support",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "word-nav",
+    "title": "Use the Navigation pane in Word",
+    "url": "https://support.microsoft.com/en-us/word/use-the-navigation-pane-in-word",
+    "publisher": "Microsoft Support",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "word-toc",
+    "title": "Insert a table of contents",
+    "url": "https://support.microsoft.com/en-gb/word/training/insert-a-table-of-contents",
+    "publisher": "Microsoft Support",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "word-break",
+    "title": "Line and page breaks",
+    "url": "https://support.microsoft.com/en-us/word/line-and-page-breaks",
+    "publisher": "Microsoft Support",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "word-section",
+    "title": "Use section breaks to change layout or formatting",
+    "url": "https://support.microsoft.com/en-us/word/use-section-breaks-to-change-the-layout-or-formatting-in-one-section-of-your-word-document",
+    "publisher": "Microsoft Support",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "word-track",
+    "title": "Track changes in Word",
+    "url": "https://support.microsoft.com/en-us/word/training/track-changes-in-word",
+    "publisher": "Microsoft Support",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "word-paste",
+    "title": "Control formatting when you paste text",
+    "url": "https://support.microsoft.com/en-us/word/control-the-formatting-when-you-paste-text",
+    "publisher": "Microsoft Support",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "excel-keys",
+    "title": "Keyboard shortcuts in Excel",
+    "url": "https://support.microsoft.com/en-us/accessibility/excel/keyboard-shortcuts-in-excel",
+    "publisher": "Microsoft Support",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "excel-table",
+    "title": "Create and format tables",
+    "url": "https://support.microsoft.com/en-gb/excel/get-started/create-and-format-tables",
+    "publisher": "Microsoft Support",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "excel-freeze",
+    "title": "Freeze panes",
+    "url": "https://support.microsoft.com/en-gb/excel/get-started/freeze-panes-to-lock-rows-and-columns",
+    "publisher": "Microsoft Support",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "excel-cf",
+    "title": "Use conditional formatting",
+    "url": "https://support.microsoft.com/en-us/excel/use-conditional-formatting-to-highlight-information-in-excel",
+    "publisher": "Microsoft Support",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "excel-pivot",
+    "title": "Create a PivotTable",
+    "url": "https://support.microsoft.com/en-us/excel/get-started/create-a-pivottable-to-analyze-worksheet-data",
+    "publisher": "Microsoft Support",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "powerquery",
+    "title": "About Power Query in Excel",
+    "url": "https://support.microsoft.com/en-us/excel/about-power-query-in-excel",
+    "publisher": "Microsoft Support",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "ppt-edit",
+    "title": "Keyboard shortcuts to create PowerPoint presentations",
+    "url": "https://support.microsoft.com/en-us/accessibility/powerpoint/use-keyboard-shortcuts-to-create-powerpoint-presentations",
+    "publisher": "Microsoft Support",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "ppt-present",
+    "title": "Keyboard shortcuts to deliver PowerPoint presentations",
+    "url": "https://support.microsoft.com/en-us/accessibility/powerpoint/use-keyboard-shortcuts-to-deliver-powerpoint-presentations",
+    "publisher": "Microsoft Support",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "ppt-master",
+    "title": "What is a slide master?",
+    "url": "https://support.microsoft.com/en-us/powerpoint/training/what-is-a-slide-master-in-powerpoint",
+    "publisher": "Microsoft Support",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "ppt-align",
+    "title": "Align or arrange objects",
+    "url": "https://support.microsoft.com/en-us/office/graphics-visuals/align-or-arrange-objects",
+    "publisher": "Microsoft Support",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "outlook-search",
+    "title": "Outlook built-in search filters",
+    "url": "https://support.microsoft.com/en-us/outlook/use-outlook-s-built-in-search-filters",
+    "publisher": "Microsoft Support",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "outlook-delay",
+    "title": "Delay or schedule sending email messages",
+    "url": "https://support.microsoft.com/en-us/outlook/mail/delay-or-schedule-sending-email-messages-in-outlook",
+    "publisher": "Microsoft Support",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "outlook-cat",
+    "title": "Use categories in Outlook",
+    "url": "https://support.microsoft.com/en-us/outlook/use-categories-in-outlook",
+    "publisher": "Microsoft Support",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "vsc-keys",
+    "title": "Default keyboard shortcuts in Visual Studio Code",
+    "url": "https://code.visualstudio.com/docs/reference/default-keybindings",
+    "publisher": "Microsoft Visual Studio Code",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "vsc-edit",
+    "title": "Visual Studio Code editing overview",
+    "url": "https://code.visualstudio.com/docs/editing/getting-started/overview",
+    "publisher": "Microsoft Visual Studio Code",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "vsc-history",
+    "title": "Manage history in VS Code",
+    "url": "https://code.visualstudio.com/docs/sourcecontrol/history",
+    "publisher": "Microsoft Visual Studio Code",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "vsc-terminal",
+    "title": "Integrated terminal in Visual Studio Code",
+    "url": "https://code.visualstudio.com/docs/terminal/basics",
+    "publisher": "Microsoft Visual Studio Code",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "vsc-code",
+    "title": "Code navigation in Visual Studio Code",
+    "url": "https://code.visualstudio.com/docs/editing/editingevolved",
+    "publisher": "Microsoft Visual Studio Code",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "vsc-keyedit",
+    "title": "Keyboard shortcuts editor",
+    "url": "https://code.visualstudio.com/docs/configure/keybindings",
+    "publisher": "Microsoft Visual Studio Code",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "terminal-palette",
+    "title": "Windows Terminal command palette",
+    "url": "https://learn.microsoft.com/en-us/windows/terminal/command-palette",
+    "publisher": "Microsoft Learn",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "terminal-panes",
+    "title": "Panes in Windows Terminal",
+    "url": "https://learn.microsoft.com/en-us/windows/terminal/panes",
+    "publisher": "Microsoft Learn",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "terminal-actions",
+    "title": "Windows Terminal actions",
+    "url": "https://learn.microsoft.com/en-us/windows/terminal/customize-settings/actions",
+    "publisher": "Microsoft Learn",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "ps-location",
+    "title": "Get-Location",
+    "url": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/get-location",
+    "publisher": "Microsoft Learn",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "ps-list",
+    "title": "Get-ChildItem",
+    "url": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/get-childitem",
+    "publisher": "Microsoft Learn",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "ps-help",
+    "title": "Get-Help",
+    "url": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/get-help",
+    "publisher": "Microsoft Learn",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "ps-hash",
+    "title": "Get-FileHash",
+    "url": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/get-filehash",
+    "publisher": "Microsoft Learn",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "ps-command",
+    "title": "Get-Item",
+    "url": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/get-item",
+    "publisher": "Microsoft Learn",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "git-status",
+    "title": "git-status documentation",
+    "url": "https://git-scm.com/docs/git-status",
+    "publisher": "Git Project",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "git-diff",
+    "title": "git-diff documentation",
+    "url": "https://git-scm.com/docs/git-diff",
+    "publisher": "Git Project",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "git-log",
+    "title": "git-log documentation",
+    "url": "https://git-scm.com/docs/git-log",
+    "publisher": "Git Project",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "wsl",
+    "title": "Basic commands for WSL",
+    "url": "https://learn.microsoft.com/en-us/windows/wsl/basic-commands",
+    "publisher": "Microsoft Learn",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "wsl-files",
+    "title": "Working across Windows and Linux file systems",
+    "url": "https://learn.microsoft.com/en-us/windows/wsl/filesystems",
+    "publisher": "Microsoft Learn",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "winget",
+    "title": "Use the WinGet tool",
+    "url": "https://learn.microsoft.com/en-us/windows/package-manager/winget/",
+    "publisher": "Microsoft Learn",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "pt-top",
+    "title": "PowerToys Always On Top",
+    "url": "https://learn.microsoft.com/en-us/windows/powertoys/always-on-top",
+    "publisher": "Microsoft Learn",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "pt-zones",
+    "title": "PowerToys FancyZones",
+    "url": "https://learn.microsoft.com/en-us/windows/powertoys/fancyzones",
+    "publisher": "Microsoft Learn",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "pt-rename",
+    "title": "PowerToys PowerRename",
+    "url": "https://learn.microsoft.com/en-us/windows/powertoys/powerrename",
+    "publisher": "Microsoft Learn",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "pt-text",
+    "title": "PowerToys Text Extractor",
+    "url": "https://learn.microsoft.com/en-us/windows/powertoys/text-extractor",
+    "publisher": "Microsoft Learn",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "pt-color",
+    "title": "PowerToys Color Picker",
+    "url": "https://learn.microsoft.com/en-us/windows/powertoys/color-picker",
+    "publisher": "Microsoft Learn",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "pt-awake",
+    "title": "PowerToys Awake",
+    "url": "https://learn.microsoft.com/en-us/windows/powertoys/awake",
+    "publisher": "Microsoft Learn",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "pt-locksmith",
+    "title": "PowerToys File Locksmith",
+    "url": "https://learn.microsoft.com/en-us/windows/powertoys/file-locksmith",
+    "publisher": "Microsoft Learn",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "pt-keyboard",
+    "title": "PowerToys Keyboard Manager",
+    "url": "https://learn.microsoft.com/en-us/windows/powertoys/keyboard-manager",
+    "publisher": "Microsoft Learn",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "bl-nav",
+    "title": "Blender 4.5 Manual — Viewport Navigation",
+    "url": "https://docs.blender.org/manual/id/4.5/editors/3dview/navigate/navigation.html",
+    "publisher": "Blender Foundation",
+    "type": "official",
+    "language": "id",
+    "checked_on": "2026-12-09",
+    "retrieval": "search_excerpt"
+  },
+  {
+    "id": "bl-keymap",
+    "title": "Blender 4.5 Manual — Keymap Preferences",
+    "url": "https://docs.blender.org/manual/nb/4.5/editors/preferences/keymap.html",
+    "publisher": "Blender Foundation",
+    "type": "official",
+    "language": "nb",
+    "checked_on": "2026-12-09",
+    "retrieval": "search_excerpt"
+  },
+  {
+    "id": "bl-transform",
+    "title": "Blender 4.5 Manual — Move, Rotate, Scale",
+    "url": "https://docs.blender.org/UATEST/manual/en/4.5/modeling/meshes/editing/mesh/transform/basic.html",
+    "publisher": "Blender Foundation",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "search_excerpt"
+  },
+  {
+    "id": "bl-save",
+    "title": "Blender 4.5 Manual — Save and Load Preferences",
+    "url": "https://docs.blender.org/manual/en/4.5/editors/preferences/save_load.html",
+    "publisher": "Blender Foundation",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "search_excerpt"
+  },
+  {
+    "id": "bl-recover",
+    "title": "Blender 4.5 Manual — Recovering Data",
+    "url": "https://docs.blender.org/manual/pt/4.5/troubleshooting/recover.html",
+    "publisher": "Blender Foundation",
+    "type": "official",
+    "language": "pt",
+    "checked_on": "2026-12-09",
+    "retrieval": "search_excerpt"
+  },
+  {
+    "id": "unity-nav",
+    "title": "Unity 6.0 — Scene view navigation",
+    "url": "https://docs.unity3d.com/6000.0/Documentation/Manual/SceneViewNavigation.html",
+    "publisher": "docs.unity3d.com",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "unity-tools",
+    "title": "Unity 6.0 — Default overlays reference",
+    "url": "https://docs.unity.com/en-us/engine/6000.0/manual/working-with-scenes/scenes-manage-gameobjects/overlays/default-overlays-reference",
+    "publisher": "Unity Technologies",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "unity-shortcuts",
+    "title": "Unity 6.0 — Shortcuts Manager",
+    "url": "https://docs.unity.com/en-us/engine/6000.0/manual/unity-editor/editor-navigating-managing/shortcuts-manager",
+    "publisher": "Unity Technologies",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "unity-profiler",
+    "title": "Unity 6.0 — Profiler window",
+    "url": "https://docs.unity.com/en-us/engine/6000.0/manual/analysis/profiler/window",
+    "publisher": "Unity Technologies",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "obs-start",
+    "title": "OBS Studio Quick Start Guide",
+    "url": "https://obsproject.com/kb/quick-start-guide/",
+    "publisher": "OBS Project",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "obs-guide",
+    "title": "OBS Studio Overview",
+    "url": "https://obsproject.com/kb/OBS-Studio-Overview",
+    "publisher": "OBS Project",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "obs-record",
+    "title": "OBS Standard Recording Output Guide",
+    "url": "https://obsproject.com/kb/standard-recording-output-guide",
+    "publisher": "OBS Project",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "display-color",
+    "title": "Change display brightness and color",
+    "url": "https://support.microsoft.com/en-us/windows/hardware/display-graphics/change-display-brightness-and-color-in-windows",
+    "publisher": "Microsoft Support",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "active-hours",
+    "title": "Keep your PC up to date with active hours",
+    "url": "https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/keep-your-pc-up-to-date-with-active-hours",
+    "publisher": "Microsoft Support",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "defender",
+    "title": "Virus and threat protection in Windows Security",
+    "url": "https://support.microsoft.com/en-us/windows/security/threat-malware-protection/virus-and-threat-protection-in-the-windows-security-app",
+    "publisher": "Microsoft Support",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "gamebar",
+    "title": "Record your screen with Xbox Game Bar",
+    "url": "https://support.microsoft.com/en-us/accessibility/windows/use-a-screen-reader-to-record-your-screen-with-xbox-game-bar",
+    "publisher": "Microsoft Support",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "onenote-keys",
+    "title": "Keyboard shortcuts in OneNote",
+    "url": "https://support.microsoft.com/en-us/accessibility/onenote/keyboard-shortcuts-in-onenote",
+    "publisher": "Microsoft Support",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "onenote-tags",
+    "title": "Apply a tag to a note in OneNote",
+    "url": "https://support.microsoft.com/en-gb/onenote/onenote-help-and-learning/apply-a-tag-to-a-note-in-onenote",
+    "publisher": "Microsoft Support",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "scroll-lock",
+    "title": "Turn off Scroll Lock",
+    "url": "https://support.microsoft.com/en-us/excel/turn-off-scroll-lock",
+    "publisher": "Microsoft Support",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "network",
+    "title": "Essential network settings and tasks in Windows",
+    "url": "https://support.microsoft.com/en-us/windows/experience/connectivity-networking/essential-network-settings-and-tasks-in-windows",
+    "publisher": "Microsoft Support",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "nearby",
+    "title": "Share things with nearby devices in Windows",
+    "url": "https://support.microsoft.com/en-us/windows/experience/connectivity-networking/share-things-with-nearby-devices-in-windows",
+    "publisher": "Microsoft Support",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "print-queue",
+    "title": "Fix printer connection and printing problems",
+    "url": "https://support.microsoft.com/en-gb/windows/hardware/printer/fix-printer-connection-and-printing-problems-in-windows",
+    "publisher": "Microsoft Support",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "language-layout",
+    "title": "言語とキーボード入力レイアウトの設定",
+    "url": "https://support.microsoft.com/ja-jp/windows/hardware/input-devices/manage-the-language-and-keyboard-input-layout-settings-in-windows",
+    "publisher": "Microsoft Support",
+    "type": "official",
+    "language": "ja",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "office-pdf",
+    "title": "Save or convert to PDF or XPS in Office desktop apps",
+    "url": "https://support.microsoft.com/en-gb/office/collab-files/save-or-convert-to-pdf-or-xps-in-office-desktop-apps",
+    "publisher": "Microsoft Support",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "xlookup",
+    "title": "XLOOKUP function",
+    "url": "https://support.microsoft.com/en-gb/excel/functions/xlookup-function",
+    "publisher": "Microsoft Support",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "office-web-paste",
+    "title": "Copy and paste in Office for the web",
+    "url": "https://support.microsoft.com/en-us/word/copy-and-paste-in-office-for-the-web",
+    "publisher": "Microsoft Support",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "outlook-rules",
+    "title": "Manage email messages by using rules",
+    "url": "https://support.microsoft.com/en-gb/outlook/mail/manage-email-messages-by-using-rules-in-outlook",
+    "publisher": "Microsoft Support",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  },
+  {
+    "id": "outlook-compare",
+    "title": "Feature comparison between new and classic Outlook",
+    "url": "https://support.microsoft.com/en-gb/outlook/getstarted/feature-comparison-between-new-outlook-and-classic-outlook",
+    "publisher": "Microsoft Support",
+    "type": "official",
+    "language": "en",
+    "checked_on": "2026-12-09",
+    "retrieval": "opened"
+  }
+]

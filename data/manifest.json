@@ -1,0 +1,34 @@
+{
+  "dataset": "PCGuide",
+  "schema_version": "1.0.0",
+  "data_version": "1.0.0",
+  "language": "ja-JP",
+  "updated_on": "2026-12-09",
+  "entry_count": 241,
+  "source_count": 122,
+  "by_category": {
+    "keyboard": 24,
+    "mouse": 9,
+    "windows": 20,
+    "files": 23,
+    "system": 22,
+    "access": 6,
+    "browser": 25,
+    "ime": 12,
+    "office": 6,
+    "word": 10,
+    "excel": 20,
+    "powerpoint": 7,
+    "outlook": 4,
+    "development": 28,
+    "utilities": 8,
+    "creation": 17
+  },
+  "files": {
+    "entries": "entries.json",
+    "sources": "sources.json",
+    "taxonomy": "taxonomy.json",
+    "discovery": "discovery.json"
+  },
+  "primary_platform": "win11"
+}

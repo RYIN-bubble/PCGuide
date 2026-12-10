@@ -1,0 +1,207 @@
+{
+  "collections": [
+    {
+      "id": "start-here",
+      "title": "Windows操作を最初に覚える",
+      "goal": "入力、アプリの切り替え、ファイルの基本を順番に試す。",
+      "entry_ids": [
+        "win-key",
+        "start-search",
+        "tab-key",
+        "copy",
+        "window-switch",
+        "file-open",
+        "file-search",
+        "file-rename",
+        "snip",
+        "lock"
+      ]
+    },
+    {
+      "id": "hidden-features",
+      "title": "存在を知らないと見つかりにくい機能",
+      "goal": "機能名を知らなくても活用場面から読み始める。",
+      "entry_ids": [
+        "clipboard-history",
+        "snap-layout",
+        "desktop-new",
+        "ime-script",
+        "a11y-caption",
+        "file-path",
+        "pt-text",
+        "pt-locksmith",
+        "ppt-blank",
+        "excel-flash"
+      ]
+    },
+    {
+      "id": "organize-files",
+      "title": "散らかった資料を探し、整理する",
+      "goal": "保存先の特定、表示、まとめ作業、誤操作からの復旧をたどる。",
+      "entry_ids": [
+        "web-downloads",
+        "file-search",
+        "file-view",
+        "file-extensions",
+        "mouse-range",
+        "pt-rename",
+        "file-zip",
+        "file-delete",
+        "onedrive-versions",
+        "file-history"
+      ]
+    },
+    {
+      "id": "study-and-office",
+      "title": "講義資料から提出物を作る",
+      "goal": "資料を読みやすく表示し、文章やデータをまとめてPDFで確認する。",
+      "entry_ids": [
+        "snap",
+        "web-find",
+        "web-bookmark",
+        "pt-text",
+        "onenote-todo",
+        "word-headings",
+        "word-toc",
+        "excel-table",
+        "office-pdf"
+      ]
+    },
+    {
+      "id": "troubleshooting",
+      "title": "いつもと同じ操作が通らない",
+      "goal": "配列、フォーカス、OS、アプリ、機器の条件から切り分ける。",
+      "entry_ids": [
+        "fn-key",
+        "ime-layout",
+        "scroll-lock",
+        "excel-web-shortcut",
+        "run-dialog",
+        "device-manager",
+        "audio-output",
+        "web-site",
+        "task-manager",
+        "file-properties"
+      ]
+    },
+    {
+      "id": "developer-workflow",
+      "title": "プロジェクトの場所・差分・動作を確認する",
+      "goal": "ファイルパスと端末を確認してから、変更とWeb表示を調べる。",
+      "entry_ids": [
+        "file-path",
+        "vsc-quick",
+        "vsc-find",
+        "vsc-terminal",
+        "ps-location",
+        "git-status",
+        "git-diff",
+        "vsc-timeline",
+        "devtools-network",
+        "ps-hash"
+      ]
+    },
+    {
+      "id": "creative-workflow",
+      "title": "3D作業と画面収録の基本",
+      "goal": "視点の操作、変形、録画確認をひとつの流れで学ぶ。",
+      "entry_ids": [
+        "bl-orbit",
+        "bl-frame",
+        "bl-transform",
+        "bl-save-version",
+        "unity-frame",
+        "unity-tools",
+        "obs-scenes",
+        "obs-audio",
+        "obs-record",
+        "obs-remux"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "compare-f2",
+      "input": "F2",
+      "question": "F2はどこで何を編集するか",
+      "cases": [
+        {
+          "when": "エクスプローラーで項目を選択",
+          "uses": "ファイル名やフォルダー名を変更する。",
+          "entry_id": "file-rename"
+        },
+        {
+          "when": "Excelでセルを選択",
+          "uses": "選択セルを編集する。",
+          "entry_id": "excel-edit"
+        },
+        {
+          "when": "VS Codeで対応言語のシンボルを選択",
+          "uses": "シンボルと対応する参照の名前を変更する。",
+          "entry_id": "vsc-rename"
+        }
+      ]
+    },
+    {
+      "id": "compare-f5",
+      "input": "F5",
+      "question": "F5で更新・発表・移動を区別する",
+      "cases": [
+        {
+          "when": "Webブラウザが前面",
+          "uses": "今のページを更新する。",
+          "entry_id": "web-refresh"
+        },
+        {
+          "when": "PowerPointデスクトップ版が前面",
+          "uses": "最初から発表を開始する。",
+          "entry_id": "ppt-show"
+        },
+        {
+          "when": "Excelデスクトップ版が前面",
+          "uses": "ジャンプのダイアログを開く。",
+          "entry_id": "excel-goto"
+        }
+      ]
+    },
+    {
+      "id": "compare-ctrl-f",
+      "input": "Ctrl+F",
+      "question": "検索の対象範囲を確認する",
+      "cases": [
+        {
+          "when": "ブラウザ",
+          "uses": "現在のページの文字列を探す。",
+          "entry_id": "web-find"
+        },
+        {
+          "when": "エクスプローラー",
+          "uses": "現在の場所を起点にファイルを検索する。",
+          "entry_id": "file-search"
+        },
+        {
+          "when": "Word",
+          "uses": "今の文書の文字列を検索する。",
+          "entry_id": "word-nav"
+        }
+      ]
+    },
+    {
+      "id": "compare-input-language",
+      "input": "半角/全角・Win+Space",
+      "question": "日本語モードと入力言語を使い分ける",
+      "cases": [
+        {
+          "when": "日本語IMEのまま英数へ変更",
+          "uses": "半角/全角などでIMEの状態を切り替える。",
+          "entry_id": "ime-toggle"
+        },
+        {
+          "when": "別の言語や配列に変更",
+          "uses": "Win+Spaceで入力方式を選ぶ。",
+          "entry_id": "ime-lang"
+        }
+      ]
+    }
+  ]
+}
