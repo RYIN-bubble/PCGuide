@@ -31,11 +31,13 @@ class PCGuideApp {
     this.mainHost = null;
     this.ledMeterEl = null;
     this.soundBtnEl = null;
+    this.styleBtnEl = null;
     this.deferredInstallPrompt = null;
   }
 
   async init() {
     this.applyTheme(this.store.state.prefs.theme || 'auto');
+    this.applyVisualStyle(this.store.state.prefs.visualStyle || 'soft');
     sound.setEnabled(this.store.state.prefs.soundEnabled !== false);
     this._registerServiceWorker();
     this._listenPwaInstall();
@@ -72,6 +74,17 @@ class PCGuideApp {
       root.dataset.theme = mode;
     } else {
       delete root.dataset.theme;
+    }
+  }
+
+  applyVisualStyle(style) {
+    const normalized = style === 'atlas' ? 'atlas' : 'soft';
+    document.documentElement.dataset.style = normalized;
+    if (this.styleBtnEl) {
+      this.styleBtnEl.textContent = normalized === 'soft' ? '◫' : '▣';
+      this.styleBtnEl.title = normalized === 'soft'
+        ? '造形: マイルド立体（クリックで現行ハード操作盤へ）'
+        : '造形: 現行ハード操作盤（クリックでマイルド立体へ）';
     }
   }
 
@@ -145,7 +158,8 @@ class PCGuideApp {
           sound.playKeyClick(1.1);
           this.detailModal.open(id);
         },
-        onApplyTheme: (m) => this.applyTheme(m)
+        onApplyTheme: (m) => this.applyTheme(m),
+        onApplyVisualStyle: (s) => this.applyVisualStyle(s)
       })
     };
   }
@@ -282,7 +296,24 @@ class PCGuideApp {
               this.applyTheme(next);
               showToast(next === 'dark' ? '夜間コックピット（ダーク）に切替' : 'スタジオ（ライト）に切替');
             }
-          })
+          }),
+          (this.styleBtnEl = el('button', {
+            type: 'button',
+            class: 'tool-switch',
+            'aria-label': 'デザイン造形切替',
+            title: (this.store.state.prefs.visualStyle || 'soft') === 'soft'
+              ? '造形: マイルド立体（クリックで現行ハード操作盤へ）'
+              : '造形: 現行ハード操作盤（クリックでマイルド立体へ）',
+            text: (this.store.state.prefs.visualStyle || 'soft') === 'soft' ? '◫' : '▣',
+            onClick: () => {
+              sound.playKeyClick(1.05);
+              const cur = this.store.state.prefs.visualStyle || 'soft';
+              const next = cur === 'soft' ? 'atlas' : 'soft';
+              this.store.setPref('visualStyle', next);
+              this.applyVisualStyle(next);
+              showToast(next === 'soft' ? 'マイルド立体（2番スタイル）に切替' : '現行ハード操作盤スタイルに切替');
+            }
+          }))
         ])
       ])
     ]);

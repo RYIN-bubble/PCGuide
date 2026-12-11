@@ -4,11 +4,12 @@ import { createEntryCard, getCategoryMeta, showToast } from './components.js';
 import { createQrSvgElement } from '../qr.js';
 
 export class LibraryView {
-  constructor({ db, store, onOpenDetail, onApplyTheme }) {
+  constructor({ db, store, onOpenDetail, onApplyTheme, onApplyVisualStyle }) {
     this.db = db;
     this.store = store;
     this.onOpenDetail = onOpenDetail;
     this.onApplyTheme = onApplyTheme;
+    this.onApplyVisualStyle = onApplyVisualStyle;
     this.subTab = 'lists'; // 'lists' | 'sync' | 'setup'
     this.listFilter = 'favorite'; // 'favorite' | 'learning' | 'mastered' | 'due' | 'notes' | 'recent'
     this.root = null;
@@ -312,12 +313,31 @@ export class LibraryView {
 
   _renderSetupPanel() {
     const theme = this.store.state.prefs.theme || 'auto';
+    const visualStyle = this.store.state.prefs.visualStyle || 'soft';
     const layout = this.store.state.prefs.keyboardLayout || 'jis';
     const isStandalone = window.matchMedia?.('(display-mode: standalone)').matches || window.navigator.standalone === true;
 
     return el('div', { class: 'sync-grid' }, [
       el('section', { class: 'panel-card' }, [
         el('h2', { class: 'panel-title', text: '表示・キーボード設定' }),
+        el('div', { class: 'setting-row' }, [
+          el('span', { text: 'デザイン造形' }),
+          el('div', { class: 'segmented-control' }, [
+            { id: 'soft', label: 'マイルド立体 (2)' },
+            { id: 'atlas', label: 'ハード操作盤 (現行)' }
+          ].map((opt) =>
+            el('button', {
+              type: 'button',
+              class: `seg-btn ${visualStyle === opt.id ? 'is-active' : ''}`,
+              text: opt.label,
+              onClick: () => {
+                this.store.setPref('visualStyle', opt.id);
+                if (this.onApplyVisualStyle) this.onApplyVisualStyle(opt.id);
+                this.render(this.root);
+              }
+            })
+          ))
+        ]),
         el('div', { class: 'setting-row' }, [
           el('span', { text: 'テーマ' }),
           el('div', { class: 'segmented-control' }, [

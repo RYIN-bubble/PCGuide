@@ -3,7 +3,7 @@
 最終更新: 2026-12-10
 
 ## 現在地
-- **KEYCRAFT ATLAS（v2.0.1）デザイン全面刷新・検証PASS**: 汎用白SaaS調デザインを廃止し、ウォームストーン＋設計図ドット方眼・シグナルオレンジ／ティール／マスタードのハードウェア操作盤・GMKツートン立体キーキャップ・黒の「SECRET PICK」スポットライト・アルミ削り出し＋4連LEDキーボード図鑑・物理カードスタック発見デッキ・Web Audio静音タクタイル打鍵音・練習コンボ演出へ全面刷新。
+- **デザイン造形切替（v2.1.0）実装・検証PASS**: 温紙×マイルド橙の「マイルド立体 (2)」（`data-style="soft"`・既定）と「ハード操作盤 (現行)」（`data-style="atlas"`）をヘッダーの `◫ / ▣` スイッチおよび「記録・同期 → 設定」からいつでも切り替え可能に実装。GitHub Pages（`https://ryin-bubble.github.io/PCGuide/`）へ公開反映済み。
 - **`Start-PCGuide.cmd` / `tools/Launch-Quick.cmd` 修正済み**: 純ASCII＋CRLF改行化＆ `tools/serve.mjs --open` によりダブルクリック起動問題を解消・実起動確認済み。
 - **検証結果**:
   - `node ./verify.mjs`: PASS（241項目・16分野・122出典・既存データ完全保全）

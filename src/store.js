@@ -26,6 +26,7 @@ function createDefaultState() {
     updatedAt: Date.now(),
     prefs: {
       theme: 'auto', // 'auto' | 'light' | 'dark'
+      visualStyle: 'soft', // 'soft' | 'atlas'
       keyboardLayout: 'jis', // 'jis' | 'us'
       compactList: false,
       soundEnabled: true

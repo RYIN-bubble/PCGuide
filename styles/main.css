@@ -3135,3 +3135,283 @@ button {
     bottom: calc(var(--bottom-nav-h) + 14px + env(safe-area-inset-bottom));
   }
 }
+
+/* ==========================================================================
+   Visual Style Variant: "soft" (温紙 × マイルド橙 × 極細1px境界・柔らかな立体感)
+   ========================================================================== */
+:root[data-style='soft'] {
+  --bg: #EFEBE2;
+  --surface: rgba(255, 253, 249, 0.92);
+  --surface-2: #EFECE5;
+  --surface-inset: #E5E0D5;
+  --ink: #22201D;
+  --ink-2: #57524A;
+  --ink-3: #827B70;
+  --border: rgba(34, 32, 29, 0.10);
+  --border-ink: rgba(34, 32, 29, 0.14);
+
+  --signal: #D95525;
+  --signal-hover: #C2471B;
+  --signal-tint: rgba(217, 85, 37, 0.11);
+
+  --shadow-hard-sm: 0 2px 8px rgba(25, 24, 21, 0.045);
+  --shadow-hard: 0 6px 20px rgba(25, 24, 21, 0.07);
+  --shadow-hard-lg: 0 12px 32px rgba(25, 24, 21, 0.10);
+}
+
+:root[data-style='soft'] body {
+  background-color: #EFEBE2;
+  background-image: linear-gradient(180deg, #F5F2EB 0%, #ECE7DD 100%);
+  background-size: 100% 100%;
+  background-attachment: fixed;
+}
+
+:root[data-style='soft'] .top-console {
+  background: rgba(251, 249, 244, 0.88);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+  box-shadow: 0 2px 12px rgba(25, 24, 21, 0.04);
+}
+
+:root[data-style='soft'] .brand-mark {
+  border: none;
+  box-shadow: 0 3px 10px rgba(217, 85, 37, 0.28);
+}
+
+:root[data-style='soft'] .console-nav {
+  background: rgba(34, 32, 29, 0.05);
+  border: 1px solid rgba(34, 32, 29, 0.06);
+}
+
+:root[data-style='soft'] .nav-btn.is-active {
+  background: #FFFFFF;
+  color: var(--ink);
+  border-color: rgba(34, 32, 29, 0.08);
+  box-shadow: 0 2px 6px rgba(25, 24, 21, 0.08);
+}
+
+:root[data-style='soft'] .tool-switch,
+:root[data-style='soft'] .btn-icon-round,
+:root[data-style='soft'] .btn-secondary {
+  border: 1px solid rgba(34, 32, 29, 0.14);
+  box-shadow: 0 1px 3px rgba(25, 24, 21, 0.06);
+}
+
+:root[data-style='soft'] .btn-primary {
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  box-shadow: 0 3px 10px rgba(217, 85, 37, 0.26);
+}
+
+:root[data-style='soft'] .search-hero,
+:root[data-style='soft'] .entry-card,
+:root[data-style='soft'] .collection-card,
+:root[data-style='soft'] .comparison-card,
+:root[data-style='soft'] .category-tile,
+:root[data-style='soft'] .cat-detail-header,
+:root[data-style='soft'] .kb-mod-dock,
+:root[data-style='soft'] .kb-inspector,
+:root[data-style='soft'] .practice-mode-card,
+:root[data-style='soft'] .practice-launcher,
+:root[data-style='soft'] .practice-stage,
+:root[data-style='soft'] .practice-summary,
+:root[data-style='soft'] .kpi-card,
+:root[data-style='soft'] .panel-card {
+  border-width: 1px;
+  border-color: var(--border);
+}
+
+:root[data-style='soft'] .entry-card:hover,
+:root[data-style='soft'] .category-tile:hover {
+  transform: translateY(-2px);
+  border-color: rgba(217, 85, 37, 0.28);
+}
+
+:root[data-style='soft'] .search-box-wrap {
+  border: 1px solid rgba(34, 32, 29, 0.14);
+  box-shadow: inset 0 1px 3px rgba(25, 24, 21, 0.05);
+}
+:root[data-style='soft'] .search-box-wrap:focus-within {
+  border-color: var(--signal);
+  box-shadow: 0 0 0 3px var(--signal-tint);
+}
+
+:root[data-style='soft'] .filter-chip {
+  border: 1px solid rgba(34, 32, 29, 0.08);
+  border-radius: 999px;
+}
+:root[data-style='soft'] .filter-chip.is-active {
+  box-shadow: 0 2px 8px rgba(217, 85, 37, 0.24);
+}
+
+/* Soft Spotlight PICK Card (上品に馴染むテラコッタクリーム) */
+:root[data-style='soft'] .spotlight-card {
+  background: linear-gradient(155deg, #F5EAE0 0%, #EDE0D2 100%);
+  color: #22201D;
+  border: 1px solid rgba(217, 85, 37, 0.24);
+  box-shadow: 0 4px 16px rgba(25, 24, 21, 0.06);
+}
+:root[data-style='soft'] .spotlight-card::before {
+  background: radial-gradient(circle at 90% 10%, rgba(217, 85, 37, 0.12), transparent 50%);
+}
+:root[data-style='soft'] .spotlight-title { color: #22201D; }
+:root[data-style='soft'] .spotlight-desc { color: #5C554C; }
+:root[data-style='soft'] .spotlight-badge {
+  background: var(--signal);
+  color: #FFFFFF;
+  border-radius: 999px;
+}
+:root[data-style='soft'] .spotlight-shuffle-btn {
+  border: 1px solid rgba(34, 32, 29, 0.16);
+  background: rgba(255, 255, 255, 0.65);
+  color: #22201D;
+}
+:root[data-style='soft'] .spotlight-foot {
+  border-top-color: rgba(34, 32, 29, 0.09);
+}
+:root[data-style='soft'] .spotlight-open-btn {
+  border: 1px solid rgba(34, 32, 29, 0.14);
+  background: #FFFFFF;
+  color: #22201D;
+  box-shadow: 0 2px 6px rgba(25, 24, 21, 0.07);
+}
+:root[data-style='soft'] .spotlight-more-btn {
+  color: var(--signal);
+}
+
+:root[data-style='soft'] .keycap {
+  border: 1px solid #CFC9BE;
+  box-shadow: 0 2px 0 #BDB7AB, inset 0 1px 0 rgba(255, 255, 255, 0.85);
+}
+:root[data-style='soft'] .kbd-mod-win {
+  border-color: #B43F15;
+  box-shadow: 0 2px 0 #8E2E0C;
+}
+:root[data-style='soft'] .kbd-mod-ctrl {
+  border-color: #1F1E1B;
+  box-shadow: 0 2px 0 #0F0E0C;
+}
+
+:root[data-style='soft'] .serendipity-card {
+  border-width: 1px;
+  border-color: var(--border);
+}
+:root[data-style='soft'] .deck-stack-wrap::before,
+:root[data-style='soft'] .deck-stack-wrap::after {
+  border-width: 1px;
+  border-color: var(--border);
+}
+:root[data-style='soft'] .btn-deck {
+  border-width: 1px;
+  box-shadow: 0 2px 6px rgba(25, 24, 21, 0.07);
+}
+:root[data-style='soft'] .discover-rank-pill {
+  border-width: 1px;
+  box-shadow: 0 3px 10px rgba(25, 24, 21, 0.12);
+}
+
+:root[data-style='soft'] .kb-chassis {
+  border-width: 1px;
+  border-color: rgba(34, 32, 29, 0.18);
+  box-shadow: 0 14px 36px rgba(25, 24, 21, 0.12);
+}
+
+:root[data-style='soft'] .dojo-prompt-card {
+  background: linear-gradient(155deg, #F5EAE0 0%, #EDE0D2 100%);
+  color: #22201D;
+  border: 1px solid rgba(217, 85, 37, 0.22);
+}
+:root[data-style='soft'] .dojo-prompt-label { color: var(--signal); }
+:root[data-style='soft'] .dojo-prompt-title { color: #22201D; }
+:root[data-style='soft'] .dojo-prompt-desc { color: #57524A; }
+:root[data-style='soft'] .dojo-prompt-ex { color: #756E64; }
+:root[data-style='soft'] .dojo-input-notice {
+  background: rgba(255, 255, 255, 0.65);
+  color: #57524A;
+}
+
+:root[data-style='soft'] .detail-sheet {
+  border-left: 1px solid var(--border);
+}
+:root[data-style='soft'] .detail-header {
+  border-bottom: 1px solid var(--border);
+}
+:root[data-style='soft'] .bottom-nav {
+  border-top: 1px solid var(--border);
+  background: rgba(251, 249, 244, 0.92);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+/* Soft Dark Mode overrides */
+:root[data-style='soft'][data-theme='dark'] {
+  --bg: #15171C;
+  --surface: rgba(30, 33, 40, 0.92);
+  --surface-2: #242831;
+  --border: rgba(255, 255, 255, 0.09);
+  --border-ink: rgba(255, 255, 255, 0.14);
+}
+:root[data-style='soft'][data-theme='dark'] body {
+  background-color: #15171C;
+  background-image: linear-gradient(180deg, #1A1D24 0%, #121419 100%);
+}
+:root[data-style='soft'][data-theme='dark'] .top-console,
+:root[data-style='soft'][data-theme='dark'] .bottom-nav {
+  background: rgba(24, 27, 33, 0.88);
+}
+:root[data-style='soft'][data-theme='dark'] .nav-btn.is-active {
+  background: var(--signal);
+  color: #FFFFFF;
+}
+:root[data-style='soft'][data-theme='dark'] .spotlight-card,
+:root[data-style='soft'][data-theme='dark'] .dojo-prompt-card {
+  background: linear-gradient(155deg, #252832 0%, #1D2028 100%);
+  color: #F5F2EA;
+  border-color: rgba(255, 110, 61, 0.28);
+}
+:root[data-style='soft'][data-theme='dark'] .spotlight-title,
+:root[data-style='soft'][data-theme='dark'] .dojo-prompt-title { color: #F5F2EA; }
+:root[data-style='soft'][data-theme='dark'] .spotlight-desc,
+:root[data-style='soft'][data-theme='dark'] .dojo-prompt-desc { color: #B7B3A8; }
+:root[data-style='soft'][data-theme='dark'] .spotlight-open-btn {
+  background: #2E323E;
+  color: #F5F2EA;
+  border-color: rgba(255, 255, 255, 0.14);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root[data-style='soft']:not([data-theme='light']) {
+    --bg: #15171C;
+    --surface: rgba(30, 33, 40, 0.92);
+    --surface-2: #242831;
+    --border: rgba(255, 255, 255, 0.09);
+    --border-ink: rgba(255, 255, 255, 0.14);
+  }
+  :root[data-style='soft']:not([data-theme='light']) body {
+    background-color: #15171C;
+    background-image: linear-gradient(180deg, #1A1D24 0%, #121419 100%);
+  }
+  :root[data-style='soft']:not([data-theme='light']) .top-console,
+  :root[data-style='soft']:not([data-theme='light']) .bottom-nav {
+    background: rgba(24, 27, 33, 0.88);
+  }
+  :root[data-style='soft']:not([data-theme='light']) .nav-btn.is-active {
+    background: var(--signal);
+    color: #FFFFFF;
+  }
+  :root[data-style='soft']:not([data-theme='light']) .spotlight-card,
+  :root[data-style='soft']:not([data-theme='light']) .dojo-prompt-card {
+    background: linear-gradient(155deg, #252832 0%, #1D2028 100%);
+    color: #F5F2EA;
+    border-color: rgba(255, 110, 61, 0.28);
+  }
+  :root[data-style='soft']:not([data-theme='light']) .spotlight-title,
+  :root[data-style='soft']:not([data-theme='light']) .dojo-prompt-title { color: #F5F2EA; }
+  :root[data-style='soft']:not([data-theme='light']) .spotlight-desc,
+  :root[data-style='soft']:not([data-theme='light']) .dojo-prompt-desc { color: #B7B3A8; }
+  :root[data-style='soft']:not([data-theme='light']) .spotlight-open-btn {
+    background: #2E323E;
+    color: #F5F2EA;
+    border-color: rgba(255, 255, 255, 0.14);
+  }
+}
