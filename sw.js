@@ -1,5 +1,5 @@
 const CACHE_PREFIX = 'pcguide-cache-';
-const CACHE_VERSION = 'v2.1.0';
+const CACHE_VERSION = 'v2.1.1';
 const CACHE_NAME = `${CACHE_PREFIX}${CACHE_VERSION}`;
 
 const APP_SHELL_URLS = [
