@@ -2622,18 +2622,19 @@ button {
   gap: 4px;
 }
 
-/* ===== Detail Modal / Hardware Drawer Sheet ===== */
+/* ===== Detail Modal (Centered Wide Dialog on PC, Bottom Sheet on Mobile) ===== */
 .detail-backdrop {
   position: fixed;
   inset: 0;
-  background: rgba(20, 18, 15, 0.56);
-  backdrop-filter: blur(4px);
+  background: rgba(20, 18, 15, 0.48);
   z-index: 100;
   display: flex;
-  justify-content: flex-end;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
   opacity: 0;
   pointer-events: none;
-  transition: opacity 0.18s ease;
+  transition: opacity 0.16s ease;
 }
 
 .detail-backdrop.is-open {
@@ -2642,20 +2643,22 @@ button {
 }
 
 .detail-sheet {
-  width: min(710px, 100vw);
-  height: 100dvh;
+  width: min(860px, 92vw);
+  max-height: 88dvh;
+  height: auto;
   background: var(--surface);
-  border-left: 2.5px solid var(--border-ink);
+  border: 2px solid var(--border-ink);
+  border-radius: var(--radius-lg);
   overflow-y: auto;
-  box-shadow: var(--shadow-modal);
-  transform: translateX(36px);
-  transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+  box-shadow: var(--shadow-hard-lg);
+  transform: translateY(14px) scale(0.985);
+  transition: transform 0.18s cubic-bezier(0.22, 1, 0.36, 1);
   display: flex;
   flex-direction: column;
 }
 
 .detail-backdrop.is-open .detail-sheet {
-  transform: translateX(0);
+  transform: translateY(0) scale(1);
 }
 
 .detail-header {
@@ -3102,13 +3105,17 @@ button {
 
   /* Mobile Bottom Sheet */
   .detail-backdrop {
+    padding: 0;
     align-items: flex-end;
     justify-content: center;
   }
   .detail-sheet {
     width: 100vw;
+    max-height: 92dvh;
     height: 92dvh;
     border-left: none;
+    border-right: none;
+    border-bottom: none;
     border-top: 2.5px solid var(--border-ink);
     border-radius: 22px 22px 0 0;
     transform: translateY(48px);
@@ -3348,7 +3355,8 @@ button {
 }
 
 :root[data-style='soft'] .detail-sheet {
-  border-left: 1px solid var(--border);
+  border: 1px solid var(--border);
+  box-shadow: 0 24px 64px rgba(25, 24, 21, 0.22);
 }
 :root[data-style='soft'] .detail-header {
   border-bottom: 1px solid var(--border);
